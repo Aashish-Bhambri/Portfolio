@@ -121,7 +121,7 @@ const LeftContent = () => {
               <span className='truncate'>GitHub</span>
             </a>
             <a
-              href='https://linkedin.com'
+              href='https://www.linkedin.com/in/aashish-bhambri-3750b9249/'
               target='_blank'
               rel='noopener noreferrer'
               aria-label='LinkedIn Profile'
