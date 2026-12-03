@@ -6,7 +6,7 @@ export const projects = [
     shortDes: 'Real-time uptime tracking, Redis/BullMQ worker queues & latency telemetry.',
     subtitle: 'Building reliable endpoint monitoring infrastructure with automated health checks and incident telemetry.',
     img: '/apiMonitor.png',
-    liveUrl: 'https://api-monitor-qtlz.vercel.app/',
+    liveUrl: 'https://api-monitor-4v96.vercel.app/',
     githubUrl: 'https://github.com/Aashish-Bhambri',
     status: 'In Progress',
     role: 'Full-Stack Engineer',
