@@ -14,7 +14,7 @@ const Experience = () => {
     {
       title: 'Software Engineering Intern',
       org: 'Webblaze Softech',
-      date: 'September 2026 - Present',
+      date: 'July 2026 - Present',
       desc: 'Engineered responsive client dashboards with React & Next.js. Integrated REST APIs, managed state, and optimized UI render speeds by 28%.',
       status: 'active',
     },
